@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for Mutti, a private self-hosted AI assistant.">
+    <meta name="robots" content="index,follow">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
+    <link rel="canonical" href="https://mutti-info.client.dk/privacy">
+    <link rel="stylesheet" href="/styles.css">
+    <title>Privacy Policy — Mutti</title>
+</head>
+<body>
+<main>
+    <nav aria-label="Mutti pages"><a href="/">Mutti home</a><a href="/terms">Terms of Service</a></nav>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Effective date: 26 August 2026</p>
+
+    <p class="notice">Mutti is a private, self-hosted AI assistant operated by Nezar Nielsen. It helps its authorized users with chat, reminders, daily briefings, and user-configured personal services. This policy explains how Mutti handles data, including information received through Google APIs.</p>
+
+    <h2>Data controller and contact</h2>
+    <p>Mutti is privately operated by Nezar Nielsen in Denmark. Privacy and deletion requests can be sent to <a href="mailto:nezar@control.dk">nezar@control.dk</a>.</p>
+
+    <h2>Google and Gmail data</h2>
+    <p>When a user connects a Gmail account, Mutti requests read-only Gmail access. Depending on the feature the user invokes, Mutti may access:</p>
+    <ul>
+        <li>the authorized Gmail address;</li>
+        <li>message identifiers, sender, recipient, subject, date, labels, selected mail headers, and Gmail-provided snippets;</li>
+        <li>message body text only when the user explicitly requests a full-content search or opens a specific message.</li>
+    </ul>
+    <p>Mutti uses this information only to retrieve mail requested by the user, identify relevant or actionable mail, screen mail content for unsafe instructions, answer user questions, and prepare personal daily briefings. The Gmail integration is read-only: Mutti cannot send, modify, archive, delete, or mark mail as read, and it does not fetch attachments.</p>
+
+    <h2>Storage and retention</h2>
+    <ul>
+        <li>OAuth access and refresh tokens are stored on the private Mutti server in a local file restricted to the server account.</li>
+        <li>Mutti stores account identifiers, scan checkpoints, a bounded list of recently seen message IDs, and a bounded queue of actionable message metadata and snippets. Pending briefing items normally expire after 48 hours.</li>
+        <li>Full message bodies are fetched on demand and are not added to the Gmail connector's account cache. A requested result or generated summary may appear in the user's Mutti chat history.</li>
+        <li>Local rotating backups may retain stored Mutti data for approximately 63 days before aging out.</li>
+    </ul>
+
+    <h2>AI processing and disclosure</h2>
+    <p>Mutti may send the minimum mail content needed to AI service providers configured by the operator for safety screening, answering an explicit user request, or generating a daily briefing. This can include sender, subject, snippet, and—only for an explicit full-content request—relevant message body text. These providers process the data on Mutti's behalf for the requested feature.</p>
+    <p>Mutti does not sell Google user data, use it for advertising, determine creditworthiness, or disclose it to data brokers. It does not use Gmail data to train a general-purpose model.</p>
+
+    <h2>Google API Limited Use</h2>
+    <p>Mutti's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h2>Security</h2>
+    <p>Mutti uses HTTPS, least-privilege read-only authorization, restricted local token-file permissions, bounded caches, and authenticated access to the private application. No system can guarantee absolute security, but access is limited to the operator and explicitly authorized users.</p>
+
+    <h2>Your choices and deletion</h2>
+    <p>A user can revoke Mutti's Google access from their Google Account security settings at any time. The user may also request deletion of the stored OAuth tokens, Gmail connector state, and related Mutti history by contacting the operator. Data already present in rotating backups disappears as those backups age out.</p>
+
+    <h2>Changes</h2>
+    <p>This policy will be updated when Mutti materially changes how it accesses, uses, stores, or shares user data. The effective date above identifies the current version.</p>
+
+    <footer>Mutti · Private self-hosted AI assistant · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></footer>
+</main>
+</body>
+</html>

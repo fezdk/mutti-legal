@@ -1,0 +1,31 @@
+:root {
+    color-scheme: light dark;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --background: #0d1117;
+    --surface: #161b22;
+    --border: #30363d;
+    --text: #e6edf3;
+    --muted: #8b949e;
+    --accent: #79b8ff;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--background); color: var(--text); line-height: 1.65; }
+main { width: min(780px, calc(100% - 40px)); margin: 0 auto; padding: 48px 0 72px; }
+nav { display: flex; flex-wrap: wrap; gap: 18px; margin-bottom: 42px; font-size: 14px; }
+a { color: var(--accent); }
+h1 { margin: 0 0 4px; font-size: clamp(36px, 8vw, 56px); line-height: 1.08; }
+h2 { margin-top: 36px; font-size: 21px; }
+.updated, .eyebrow { color: var(--muted); }
+.eyebrow { margin: 0 0 10px; text-transform: uppercase; letter-spacing: .12em; font-size: 12px; }
+.lede { max-width: 680px; font-size: 20px; }
+.notice, .card { padding: 18px 20px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 32px 0; }
+.card h2 { margin: 0 0 8px; font-size: 17px; }
+.card p { margin: 0; color: var(--muted); font-size: 14px; }
+li { margin: 7px 0; }
+footer { margin-top: 52px; padding-top: 22px; border-top: 1px solid var(--border); color: var(--muted); font-size: 14px; }
+@media (max-width: 680px) { .cards { grid-template-columns: 1fr; } }
+@media (prefers-color-scheme: light) {
+    :root { --background: #fff; --surface: #f6f8fa; --border: #d0d7de; --text: #1a1a1a; --muted: #57606a; --accent: #0969da; }
+}
